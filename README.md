@@ -1,1 +1,3 @@
-# plp-python-week-8
+## Reflection
+
+The hardest part for me was the To-Do List, because it had its own menu inside the main menu and I had to keep track of which loop I was in. The bug that took me longest to fix was removing a task. The list shows tasks starting from 1, but Python counts from 0, so I had to subtract 1 before using pop(). I also had to stop the program from crashing when someone types letters instead of numbers, and I solved this with isdigit(). Writing my plan in toolkit_plan.txt first made the coding much easier because I already knew my menu and my tools. Testing each tool one at a time helped me find mistakes early. With one more week, I would add a countdown timer, save the to-do list to a file so it is not lost when the program closes, and add a high score to the guessing game.
