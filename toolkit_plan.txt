@@ -1,0 +1,72 @@
+PERSONAL MINI-TOOLKIT - PLAN
+=============================
+
+1. TOOLS AND WHAT EACH ONE DOES
+-------------------------------
+Tool 1 - Number Guessing Game:
+  The computer picks a secret number from 1 to 10 and gives "too high" or
+  "too low" hints until the player guesses it (or types q to give up).
+
+Tool 2 - To-Do List:
+  Lets the user add tasks, view all tasks, and remove a finished task,
+  and remembers the tasks while the program is running.
+
+Tool 3 - Simple Calculator:
+  Takes two numbers and an operation (+, -, *, /) and shows the answer,
+  including a friendly message if the user tries to divide by zero.
+
+Tool 4 - Name Formatter:
+  Takes a full name and shows it in UPPERCASE, lowercase, Title Case,
+  with the initials, and the number of letters.
+
+
+2. EXACT MENU TEXT
+------------------
+=== PERSONAL MINI-TOOLKIT ===
+1. Number Guessing Game
+2. To-Do List
+3. Simple Calculator
+4. Name Formatter
+5. Quit
+Choose a tool (1-5):
+
+(The To-Do List has its own small menu)
+--- To-Do List ---
+1. Add a task
+2. View tasks
+3. Remove a task
+4. Back to main menu
+Choose an option (1-4):
+
+
+3. CONCEPTS USED BY EACH TOOL
+-----------------------------
+Main menu:
+  - while loop (keeps showing the menu until Quit)
+  - if / elif / else (routes the choice, handles invalid choices)
+  - f-strings, input() and print()
+
+Tool 1 - Number Guessing Game:
+  - random.randint for the secret number
+  - while loop (keeps asking for guesses)
+  - if / elif / else (too low, too high, correct)
+  - counter variable (attempts), isdigit() to check the input
+  - f-strings for the result message
+
+Tool 2 - To-Do List:
+  - LIST that changes while the program runs (append, pop)
+  - for loop with enumerate to show numbered tasks
+  - while loop for the To-Do submenu
+  - if / elif / else, len() to check whether the list is empty
+  - f-strings
+
+Tool 3 - Simple Calculator:
+  - if / elif / else to choose the operation and avoid dividing by zero
+  - variables and type conversion (text to float)
+  - f-strings (with number formatting)
+
+Tool 4 - Name Formatter:
+  - string methods: upper(), lower(), title(), split(), strip()
+  - for loop over the words to build the initials
+  - if / else to reject an empty name
+  - f-strings
