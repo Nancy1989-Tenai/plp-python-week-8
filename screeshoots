@@ -1,0 +1,32 @@
+====================================
+  Welcome to your Personal Mini-Toolkit!
+====================================
+
+MAIN MENU
+1. Number Guessing Game
+2. To-Do List
+3. Simple Calculator
+4. Name Formatter
+5. Quit
+Choose a tool (1-5): 9
+Sorry, '9' is not on the menu. Please choose a number from 1 to 5.
+
+--- Number Guessing Game ---
+Guess a number between 1 and 20 (or type 'q' to stop): 10
+Too high. Try a smaller number.
+
+--- To-Do List ---
+Added: 'Buy bread'. You now have 1 task(s).
+Your tasks:
+  1. Buy bread
+
+--- Simple Calculator ---
+8.0 / 2.0 = 4.0
+
+--- Name Formatter ---
+Title Case : Amina Yusuf
+UPPERCASE  : AMINA YUSUF
+lowercase  : amina yusuf
+Characters : 11
+
+Thanks for using the toolkit. Goodbye!
